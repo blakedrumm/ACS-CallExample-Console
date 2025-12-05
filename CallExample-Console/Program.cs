@@ -26,6 +26,7 @@
 //
 // Author: Blake Drumm (blakedrumm@microsoft.com)
 // Created: December 5th, 2025
+// Version: 1.0.0
 // License: MIT
 // ============================================================================
 using Azure;
