@@ -6,7 +6,12 @@
 		<LangVersion>12.0</LangVersion>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
+		<ApplicationIcon>10010-icon-service-Quickstart-Center.ico</ApplicationIcon>
 	</PropertyGroup>
+
+	<ItemGroup>
+	  <Content Include="10010-icon-service-Quickstart-Center.ico" />
+	</ItemGroup>
 
 	<ItemGroup>
 		<PackageReference Include="Azure.Communication.CallAutomation" Version="1.5.0" />
