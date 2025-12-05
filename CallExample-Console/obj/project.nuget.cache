@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "6brSKBU15ho=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\blakedrumm\\source\\repos\\CallExample-Console\\CallExample-Console\\CallExample-Console.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\azure.communication.callautomation\\1.5.0\\azure.communication.callautomation.1.5.0.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\azure.communication.common\\1.4.0\\azure.communication.common.1.4.0.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\azure.communication.phonenumbers\\1.5.0\\azure.communication.phonenumbers.1.5.0.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\azure.core\\1.47.3\\azure.core.1.47.3.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\libphonenumber-csharp\\9.0.20\\libphonenumber-csharp.9.0.20.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\system.clientmodel\\1.6.1\\system.clientmodel.1.6.1.nupkg.sha512",
+    "C:\\Users\\blakedrumm\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
